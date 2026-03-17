@@ -5,3 +5,4 @@ openpyxl==3.1.2
 streamlit==1.32.2
 python-dotenv==1.2.2
 supabase
+plotly
