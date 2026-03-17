@@ -6,4 +6,3 @@ streamlit==1.55.0
 python-dotenv==1.2.2
 supabase
 plotly
-stramlit-extras
